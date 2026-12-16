@@ -69,8 +69,8 @@ export const projects: Project[] = [
     ],
   },
   {
-    id: "plan3d",
-    name: "plan3d",
+    id: "xtrude",
+    name: "xTrude",
     line: "Turns an architect's PDF floor plan into a 3D model for a VR walkthrough.",
     status: "Plan 1 converts and validates end to end",
     about:
